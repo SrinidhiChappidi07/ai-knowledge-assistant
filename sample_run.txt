@@ -1,0 +1,209 @@
+Welcome to AI Knowledge Assistant, Student!
+Loaded 4 document(s).
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question: What is the leave policy?
+
+[SIMULATED ANSWER] Leave policy: Full-time employees receive 18 days of paid annual leave per calendar year.
+Source: HR_Policy.txt
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question: How many sick leave days do employees get?
+
+[SIMULATED ANSWER] Sick leave: Employees receive 10 days of paid sick leave per year. A medical certificate is required for absences longer than 2 consecutive days.
+Source: HR_Policy.txt
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question: How do I reset my password?
+
+[SIMULATED ANSWER] Password reset: Use the self-service portal or contact the IT helpdesk. Passwords expire every 90 days.
+Source: IT_FAQ.txt
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question: When are project status reports due?
+
+[SIMULATED ANSWER] Project status reports are due every Friday by 5:00 PM.
+Source: Project_Guidelines.txt
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question: When is Republic Day?
+
+[SIMULATED ANSWER] holiday: Republic Day, date: 26 January 2027, type: National
+Source: Holidays.csv
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question:   what is the LEAVE policy  
+
+[SIMULATED ANSWER] Leave policy: Full-time employees receive 18 days of paid annual leave per calendar year.
+Source: HR_Policy.txt
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question: Who won the cricket match?
+
+I could not find enough information in the documents to answer that.
+Source: none
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 1
+Your question:    
+Error: Question cannot be empty.
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 2
+Available: HR_Policy.txt, Holidays.csv, IT_FAQ.txt, Project_Guidelines.txt
+Document name: IT_FAQ
+
+[SIMULATED SUMMARY] IT_FAQ.txt (84 words)
+- Password reset: Use the self-service portal or contact the IT helpdesk. Passwords expire every 90 days.
+- VPN access: Install the company VPN client and sign in with your work account.
+- Laptop issues: Raise a ticket with the IT helpdesk. Critical issues are handled within 4 hours.
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 2
+Available: HR_Policy.txt, Holidays.csv, IT_FAQ.txt, Project_Guidelines.txt
+Document name: missing.txt
+Error: No document named 'missing.txt'. Available: HR_Policy.txt, Holidays.csv, IT_FAQ.txt, Project_Guidelines.txt
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 9
+Invalid choice. Enter a number from 1 to 6.
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 5
+- What is the leave policy?
+- How many sick leave days do employees get?
+- How do I reset my password?
+- When are project status reports due?
+- When is Republic Day?
+- Who won the cricket match?
+Unique: 6 | Duplicates: 1
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 3
+
+1. Q: What is the leave policy?
+   A: [SIMULATED ANSWER] Leave policy: Full-time employees receive 18 days of paid annual leave per calendar year.
+   Source: HR_Policy.txt | Estimated tokens: 28
+
+2. Q: How many sick leave days do employees get?
+   A: [SIMULATED ANSWER] Sick leave: Employees receive 10 days of paid sick leave per year. A medical certificate is required for absences longer than 2 consecutive days.
+   Source: HR_Policy.txt | Estimated tokens: 45
+
+3. Q: How do I reset my password?
+   A: [SIMULATED ANSWER] Password reset: Use the self-service portal or contact the IT helpdesk. Passwords expire every 90 days.
+   Source: IT_FAQ.txt | Estimated tokens: 32
+
+4. Q: When are project status reports due?
+   A: [SIMULATED ANSWER] Project status reports are due every Friday by 5:00 PM.
+   Source: Project_Guidelines.txt | Estimated tokens: 24
+
+5. Q: When is Republic Day?
+   A: [SIMULATED ANSWER] holiday: Republic Day, date: 26 January 2027, type: National
+   Source: Holidays.csv | Estimated tokens: 20
+
+6. Q: what is the LEAVE policy
+   A: [SIMULATED ANSWER] Leave policy: Full-time employees receive 18 days of paid annual leave per calendar year.
+   Source: HR_Policy.txt | Estimated tokens: 28
+
+7. Q: Who won the cricket match?
+   A: I could not find enough information in the documents to answer that.
+   Source: none | Estimated tokens: 23
+
+Total questions: 7
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 4
+app_name: AI Knowledge Assistant
+model_name: demo-model
+temperature: 0.7
+max_tokens: 150
+user_name: Student
+memory_enabled: True
+cost_per_1000_tokens: 0.002
+
+1. Ask a question
+2. Summarize a document
+3. View conversation history
+4. View application configuration
+5. View unique questions
+6. Exit
+Choose an option (1-6): 6
+Estimated tokens: 200 | Illustrative cost: $0.00040
+Goodbye!

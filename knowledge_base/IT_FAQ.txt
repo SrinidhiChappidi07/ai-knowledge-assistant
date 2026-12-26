@@ -1,0 +1,8 @@
+Nimbus Labs IT FAQ (fictional sample)
+
+Password reset: Use the self-service portal or contact the IT helpdesk. Passwords expire every 90 days.
+VPN access: Install the company VPN client and sign in with your work account.
+Laptop issues: Raise a ticket with the IT helpdesk. Critical issues are handled within 4 hours.
+Software installation requires approval from your manager and the IT team.
+Multi-factor authentication is mandatory for email and VPN.
+Report suspicious emails to the security team and do not click any links.

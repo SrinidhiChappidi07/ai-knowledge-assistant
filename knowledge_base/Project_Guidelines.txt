@@ -1,0 +1,8 @@
+Nimbus Labs Project Guidelines (fictional sample)
+
+Every project must have a named owner and a written scope document before development starts.
+Code review: Each pull request needs approval from at least one reviewer before merging.
+Branch names should follow the pattern feature/short-description or fix/short-description.
+Daily stand-up meetings are held at 10:00 AM and last no longer than 15 minutes.
+Project status reports are due every Friday by 5:00 PM.
+All releases must pass automated tests before deployment to production.
